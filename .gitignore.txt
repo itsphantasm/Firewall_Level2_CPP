@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+*.tmp
+logs/*.log
+logs/security_log.txt
